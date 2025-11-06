@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<style>
+    body{
+        background-image: url(P.png);
+        background-repeat: repeat;
+        background-size: 100%;
+        margin: 0;
+    }
+    .navbar {
+        overflow:hidden;
+        background-color: #737373;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        position: fixed;
+        float: none;
+        border-radius: 100px;
+        left: 50%;
+        transform: translate(-50%);
+        box-shadow: 0px 2px 4px 0 #5d5d5d;
+        z-index: 5;
+        margin-top: 10px;  
+    }
+    .navbar a{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color:white;
+        float: left;
+        padding: 10px 21px ;
+        text-decoration: none;
+        transition: 0.5s ;
+        z-index: 5;
+    }
+    .navbar a:hover{
+        color: #b4b4b4;
+        transform: scale(.95);
+    }
+    .container-content{
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 20px;
+        margin-top: 80px;
+        gap: 10px;
+    }
+    .bg{
+        width: 280px;
+        color: #737373;
+        opacity: 1;
+        border-radius: 13px;
+        transform: rotate(-4deg);
+        box-shadow:0px 5px 8px 0 #737373 ;
+        flex: .1;
+        margin: auto;
+        margin-top: 0;
+        transition: 0.5s ease-in-out;
+    }
+    .picture{
+        width: 100%;
+        color: #737373;
+        border-radius: 13px;
+        transform: rotate(-4deg);
+        box-shadow:0px 5px 8px 0 #737373 ;
+        flex: .1;
+        margin: auto;
+        margin-top: 0;
+        transition: 0.5s ease-in-out;
+    }
+    .picture:hover{
+        transform: scale(1.2);
+    }
+    .text{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #5c5c5c;
+        font-size: 80px;
+        font-weight: bold;
+        margin: auto;
+        flex: .2;
+    }
+    .font{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #717171;
+        font-size: 20px;
+        float: left;
+        margin: auto;
+        width: 500px;
+        flex: .5;
+    }
+    .small{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        font-size: 20px;
+        padding: 15px 10px;
+        margin: 10px;
+        background-color: #545454;
+        border-radius: 10px;
+        text-decoration: none;
+    }
+    .shape-text{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #545454;
+        font-size: 20px;
+        padding: 15px 10px;
+        margin: 10px;
+        text-decoration: none;
+    }
+    .shape {
+        background-color: white;
+        width: 375px;
+        height: 500px;
+        border-radius: 10px;
+        flex: 1 1 300px; 
+        transition: 0.5s ease-in-out;
+        box-shadow: 0px 3px 5px 1px #737373;
+        border: 0;
+        margin: 0 auto; 
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start; 
+        align-items: center; 
+        text-align: center;
+        padding: 20px;
+    }
+    .shape:hover{
+        transform: scale(1.05);
+    }
+    section{
+        margin: auto;
+    }
+    .logo{
+        width: 100px;
+        padding: 10px 10px;
+        border-radius: 15px;
+    }
+    .shape a{
+        text-decoration: none;
+    }
+    .block{
+        overflow: hidden;
+        background-color: #737373;
+        left: 0;
+        right: 0;   
+        bottom: 0;
+        height:100px;
+    }
+    .block a{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        float: left;
+        font-size: 20px;
+        padding: 40px 30px;
+        text-decoration: none;
+        transition: 0.5s ;
+    }
+    .block i{
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(224, 224, 224);
+        float: right;
+        font-size: 20px;
+        padding: 40px 40px;
+        text-decoration: none;
+    }
+    .block a:hover{
+        color: #b4b4b4;
+        transform: scale(0.9);
+    }
+
+
+</style>
+
+<html>
+
+    <head>
+        <title>
+            Interest | Melvin Alveronel
+        </title>
+
+        <link rel="shortcut icon" type="image/x-icon" href="PP.png" />
+ 
+    </head>
+    <body>
+        <div class="navbar">
+            <a href="Home.html">Home</a>
+            <a style="color: #b4b4b4; transform: scale(.95);" href="Interest.html">Interest</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+
+        <br><br><br>
+
+        <p class="text" align="center">Interested In</p>
+
+        <div class="container-content">
+            <section>
+                <button class="shape" >
+                    <a>
+                        <img src="Math.png" alt="Math" class="logo">
+                        <p class="small">Mathematics</p>
+                        <p class="shape-text" align="justify">I like various fields of mathematics such as algebra, geometry, etc. It's fun because I feel satisfied after working on math problems. I also participated in a mathematics competition, namely the National Science Olympiad in the field of mathematics.</p>
+                    </a>
+                </button>
+            </section>
+
+            <section>
+                <button class="shape" >
+                    <a>
+                        <img src="physics.png" alt="Physics" class="logo">
+                        <p class="small">Physics</p>
+                        <p class="shape-text" align="justify">I like physics because I'm incredibly curious about how the world and the universe work. I also feel a sense of satisfaction from learning how the world works, even if only a little. I also participated in the science competition, namely the FKIP Science Competition "Pekan Kimia 2025".</p>
+                    </a>
+                </button>
+            </section>
+
+            <section>
+                <button class="shape" >
+                    <a>
+                        <img src="Chemistry'.png" alt="Chemistry" class="logo">
+                        <p class="small">Chemistry</p>
+                        <p class="shape-text" align="justify">I also like chemistry, because I am so curious about the composition, properties, structure, and reactions of the materials that make up the world and the universe. I also participated in the science competition, namely the FKIP Science Competition "Pekan Kimia 2025".</p>
+                    </a>
+                </button>
+            </section>
+       
+            <section>
+                <button class="shape" >
+                    <a>
+                        <img src="rubik.png" alt="Rubik" class="logo">
+                        <p class="small">Rubik's Cube</p>
+                        <p class="shape-text" align="justify">I like playing with Rubik's cubes because it gives me a sense of satisfaction after solving them. It also improves my problem-solving skills, which is quite important. I can solve them in just 20 seconds.</p>
+                    </a>
+                </button>
+            </section>
+            
+            <section>
+                <button class="shape" >
+                    <a>
+                        <img src="Coding.png" alt="Coding" class="logo">
+                        <p class="small">Programming</p>
+                        <p class="shape-text" align="justify">I love creating things, so this is the perfect fit for me. Programming makes me happy and satisfied with the results, such as websites, games, etc. I only understand a little bit of HTML, and Roblox Studio's programming language, LUA.</p>
+                    </a>
+                </button>
+            </section>
+
+             <section>
+                <button class="shape" >
+                    <a>
+                        <img src="Photo.png" alt="Photo" class="logo">
+                        <p class="small">Photography</p>
+                        <p class="shape-text" align="justify">I feel satisfied when I take a photo, then edit it, and see the beautiful results. I post those beautiful photos on social media. The whole process produces results that satisfy me.</p>
+                    </a>
+                </button>
+            </section>
+        </div>
+
+        <br>  <br>  <br>  <br>  <br>  <br>  <br> 
+        <br>  <br>  <br>  <br>  <br>  <br>  <br>   
+     
+        <section class="block">
+            <a href="Home.html">Home</a>
+            <a href="Interest.html">Interest</a>
+            <a href="Contact.html">Contact</a>
+            <i>erahoki.30@gmail.com</i>
+        </section>
+
+
+    </body>
+
+
+</html>

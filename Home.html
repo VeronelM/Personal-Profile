@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<style>
+    body{
+        background-image: url(Desain\ tanpa\ judul.png);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        margin: 0;
+    }
+    .navbar {
+        overflow:hidden;
+        background-color: #737373;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        position: fixed;
+        float: none;
+        border-radius: 100px;
+        left: 50%;
+        transform: translate(-50%);
+        box-shadow: 0px 2px 4px 0 #5d5d5d;
+        z-index: 5;
+        margin-top: 10px;  
+    }
+    .navbar a{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color:white;
+        float: left;
+        padding: 10px 21px ;
+        text-decoration: none;
+        transition: 0.5s ;
+        z-index: 5;
+    }
+    .navbar a:hover{
+        color: #b4b4b4;
+        transform: scale(.95);
+    }
+    .container-content{
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 20px;
+        margin-top: 80px;
+        gap: 10px;
+    }
+    .bg{
+        width: 280px;
+        color: #737373;
+        opacity: 1;
+        border-radius: 13px;
+        box-shadow:0px 5px 8px 0 #737373 ;
+        flex: .1;
+        margin: auto;
+        margin-top: 0;
+        transition: 0.5s ease-in-out;
+    }
+    .picture{
+        width: 100%;
+        color: #737373;
+        border-radius: 13px;
+        transform: rotate(-4deg);
+        box-shadow:0px 5px 8px 0 #737373 ;
+        flex: .1;
+        margin: auto;
+        margin-top: 0;
+        transition: 0.5s ease-in-out;
+    }
+    .picture:hover{
+        transform: scale(1.2);
+    }
+    .text{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #5c5c5c;
+        font-size: 80px;
+        font-weight: bold;
+        margin: auto;
+        flex: .2;
+    }
+    .font{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #717171;
+        font-size: 20px;
+        float: left;
+        margin: auto;
+        width: 500px;
+        flex: .5;
+    }
+    .small{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        font-size: 20px;
+        padding: 15px 10px;
+        margin: 10px;
+        background-color: #545454;
+        border-radius: 10px;
+        text-decoration: none;
+    }
+    .shape-text{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #545454;
+        font-size: 30px;
+        padding: 20px 15px;
+        margin: 10px;
+        text-decoration: none;
+    }
+    .shape {
+        background-image: url(BG.png);
+        background-size: contain;
+        width: 600px;
+        height: 390px;
+        border-radius: 10px;
+        flex: 1 1 300px; 
+        box-shadow: 0px 3px 5px 1px #737373;
+        border: 0;
+        margin: 0 auto; 
+        display: flex;
+        padding: 20px;
+    }
+    section{
+        margin: auto;
+    }
+    .logo{
+        width: 100px;
+        padding: 10px 10px;
+        border-radius: 15px;
+    }
+    .block{
+        overflow: hidden;
+        background-color: #737373;
+        left: 0;
+        right: 0;   
+        bottom: 0;
+        height:100px;
+    }
+    .block a{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        float: left;
+        font-size: 20px;
+        padding: 40px 30px;
+        text-decoration: none;
+        transition: 0.5s ;
+    }
+    .block i{
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(224, 224, 224);
+        float: right;
+        font-size: 20px;
+        padding: 40px 40px;
+        text-decoration: none;
+    }
+    .block a:hover{
+        color: #b4b4b4;
+        transform: scale(0.9);
+    }
+    .picture1{
+        width: 100%;
+        color: #737373;
+        border-radius: 13px;
+        transform: rotate(7deg);
+        box-shadow:0px 5px 8px 0 #737373 ;
+        flex: .1;
+        margin: auto;
+        margin-top: 0;
+        transition: 0.5s ease-in-out;
+    }
+    .picture1:hover{
+        transform: scale(1.1);
+    }
+
+</style>
+
+<html>
+
+    <head>
+        <title>
+            Home | Melvin Alveronel
+        </title>
+
+        <link rel="shortcut icon" type="image/x-icon" href="PP.png" />
+ 
+    </head>
+    <body>
+        <div class="navbar">
+            <a style="color: #b4b4b4; transform: scale(.95);" href="Home.html">Home</a>
+            <a href="Interest.html">Interest</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+
+        <div id="about">
+        <br>  <br> 
+        <div class="container-content">
+            <section>
+                <div class="bg">
+                    <img src="PP_9_16.jpg" alt="Photo" class="picture">
+                </div>
+            </section>
+            
+            <section>
+                <p class="text"> Hi, i'm <br>Melvin Alveronel<br></p>
+                <p class="font" align="justify">I am a junior high school student at Bina Bhakti 
+                    Middle School. I am interested in several things, like science, mathematics, 
+                    and computer science.
+                </p>
+            </section>
+        </div>
+
+        <br>  <br>  <br>  <br>  <br>  <br>  <br> 
+        <br>  <br>  <br>  <br>  <br>  <br>  <br>   
+
+
+        <br>
+
+        <p class="text" align="center">Introduction</p>
+        
+        <div class="container-content">
+            <section>
+                <div class="shape">
+                    <p class="shape-text" align="justify">Hi, my name is Melvin Alveronel. I am a 
+                        student at Bina Bhakti Junior High School, born in 2011. I created this 
+                        website to provide information about things that I am interested in, I like
+                         and am interested in several things, such as math, physics, chemistry, 
+                         Rubik's cube, programming, and photography.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <div class="bg">
+                    <img src="images.jpeg" alt="Photo" class="picture1">
+                </div>
+            </section>
+        </div>
+
+        <br>  <br>  <br>  <br>  <br>  <br>  <br> 
+        <br>  <br>  <br>  <br>  <br>  <br>  <br>   
+        
+     
+        <section class="block">
+            <a href="Home.html">Home</a>
+            <a href="Interest.html">Interest</a>
+            <a href="Contact.html">Contact</a>
+            <i>erahoki.30@gmail.com</i>
+        </section>
+
+
+    </body>
+
+
+</html>
